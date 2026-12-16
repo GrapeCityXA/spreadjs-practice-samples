@@ -1,4 +1,4 @@
-﻿import * as GC from "@grapecity/spread-sheets";
+﻿import * as GC from "@grapecity-software/spread-sheets";
 
 let currentPic;
 let spread = new GC.Spread.Sheets.Workbook(document.getElementById("ss"));
